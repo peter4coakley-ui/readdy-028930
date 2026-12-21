@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', system-ui, sans-serif; color: #0f1a13; background: #f6f4ec; }
+.font-display { font-family: 'Fraunces', serif; font-weight: 500; letter-spacing: -0.02em; }
+.font-italic-serif { font-family: 'Fraunces', serif; font-style: italic; font-weight: 500; }
+
+.hp-website_alt {
+  position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; opacity: 0;
+}
